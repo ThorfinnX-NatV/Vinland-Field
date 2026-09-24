@@ -1,0 +1,114 @@
+// Zed settings
+//
+// For information on how to configure Zed, see the Zed
+// documentation: https://zed.dev/docs/configuring-zed
+//
+// To see all of Zed's default settings without changing your
+// custom settings, run `zed: open default settings` from the
+// command palette (cmd-shift-p / ctrl-shift-p)
+{
+  "base_keymap": "VSCode",
+  "vim_mode": false,
+
+  "theme": {
+    "mode": "dark",
+    "light": "Gruvbox Light",
+    "dark": "Gruvbox Dark Hard"
+  },
+
+  "icon_theme": {
+    "mode": "dark",
+    "light": "Zed (Default)",
+    "dark": "Zed (Default)"
+  },
+
+  "ui_font_family": ".ZedSans",
+  "ui_font_size": 15,
+
+  "buffer_font_family": ".ZedMono",
+  "buffer_font_size": 15,
+  "buffer_font_weight": 400,
+  "buffer_line_height": "comfortable",
+
+  "tab_size": 4,
+  "hard_tabs": false,
+
+  "tabs": {
+    "file_icons": true,
+    "git_status": true,
+    "show_close_button": "hover",
+    "show_diagnostics": "all"
+  },
+
+  "tab_bar": {
+    "show": true,
+    "show_nav_history_buttons": true,
+    "show_tab_bar_buttons": true
+  },
+
+  "toolbar": {
+    "breadcrumbs": true,
+    "quick_actions": true,
+    "selections_menu": true,
+    "agent_review": true,
+    "code_actions": true
+  },
+
+  "project_panel": {
+    "dock": "left",
+    "default_width": 260,
+    "entry_spacing": "comfortable",
+    "file_icons": true,
+    "git_status": true,
+    "indent_size": 18,
+    "auto_reveal_entries": true,
+    "auto_fold_dirs": false,
+    "bold_folder_labels": false,
+    "show_diagnostics": "all",
+    "sort_mode": "directories_first",
+    "starts_open": true
+  },
+
+  "git_panel": {
+    "dock": "left",
+    "default_width": 360,
+    "status_style": "icon",
+    "fallback_branch_name": "main",
+    "group_by": "status",
+    "starts_open": false
+  },
+
+  "scrollbar": {
+    "show": "auto",
+    "git_diff": true,
+    "search_results": true,
+    "selected_text": true,
+    "diagnostics": "all",
+    "axes": {
+      "horizontal": false,
+      "vertical": true
+    }
+  },
+
+  "terminal": {
+    "line_height": "comfortable"
+  },
+
+  "languages": {
+    "Python": {
+      "tab_size": 4,
+      "hard_tabs": false,
+      "format_on_save": "on",
+
+      "code_actions_on_format": {
+        "source.organizeImports.ruff": true
+      },
+
+      "formatter": {
+        "language_server": {
+          "name": "ruff"
+        }
+      }
+    }
+  }
+}
